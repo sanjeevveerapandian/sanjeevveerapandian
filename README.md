@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=Backend+in+Java%2C+C%23+and+Node.js;Building+a+stock+exchange+matching+engine;Open+source+contributor;Always+shipping+something" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=Backend+in+Java%2C+C%23+and+Node.js;Built+a+stock+exchange+matching+engine;Built+a+UPI-style+payment+switch;Open+source+contributor;Always+shipping+something" alt="Typing SVG" />
   </a>
 </p>
 
@@ -32,8 +32,11 @@ public class Sanjeev {
         "10+ ASP.NET Core endpoints across business modules at Kanini"
     };
 
-    String currentlyBuilding = "A stock exchange matching engine in Java";
-    String learning          = "Spring Boot, DevOps, applied GenAI";
+    String[] builtRecently   = {
+        "A stock exchange matching engine in Java (live)",
+        "PaySwitch, a UPI-style payment switch in Java"
+    };
+    String learning          = "Applied GenAI, DevOps";
     String lookingFor        = "SDE-1 / Full-Stack roles";
 }
 ```
@@ -50,11 +53,12 @@ public class Sanjeev {
 
 ---
 
-### What I'm building
+### Projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Matching Engine**](https://github.com/sanjeevveerapandian/matching-engine) | Stock exchange order book with price-time priority matching, built phase by phase *(in progress)* | Java |
+| [**Matching Engine**](https://github.com/sanjeevveerapandian/matching-engine) | Stock exchange order book with price-time priority matching and crash recovery. [Live demo](https://matching-engine-hwru.onrender.com) | Java 21, Spring Boot |
+| [**PaySwitch**](https://github.com/sanjeevveerapandian/payswitch) | UPI-style payment switch across three simulated banks. Handles timeouts, reversals, reconciliation and net settlement without losing a rupee | Java 21, Spring Boot, PostgreSQL, React |
 | [**ParkEase**](https://github.com/sanjeevveerapandian/ParkEase) | Parking management with Driver / Operator / Admin roles, slot booking, overstay billing, email alerts | ASP.NET Core, React TS, SQL Server |
 | [**Movie Booking API**](https://github.com/sanjeevveerapandian/booking-system-api) | Booking backend with JWT auth, role-based access and Clean Architecture | ASP.NET Core 8, EF Core, SQL Server |
 | [**AI Interview Prep**](https://github.com/sanjeevveerapandian/AI-Interview-Prep) | Voice-based AI mock interviews with automated feedback across 10+ roles | Next.js, Firebase, Vapi AI |
@@ -65,7 +69,10 @@ public class Sanjeev {
 
 ### Open source
 
-- Merged PRs in [EventSapiens](https://github.com/SapiensCampus/EventSapiens): fixed the archive workflow so the site redeploys ([#40](https://github.com/SapiensCampus/EventSapiens/pull/40)) and stopped validate/build from deleting event files ([#42](https://github.com/SapiensCampus/EventSapiens/pull/42))
+- 3 merged PRs in [EventSapiens](https://github.com/SapiensCampus/EventSapiens):
+  - fixed the archive workflow so the site redeploys ([#40](https://github.com/SapiensCampus/EventSapiens/pull/40))
+  - stopped validate/build from deleting event files ([#42](https://github.com/SapiensCampus/EventSapiens/pull/42))
+  - made search match multi-word queries across event fields ([#47](https://github.com/SapiensCampus/EventSapiens/pull/47))
 
 ---
 
